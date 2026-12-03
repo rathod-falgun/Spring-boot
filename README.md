@@ -657,14 +657,6 @@ Beyond the notes in the original README, the source code also practices:
 - **External REST Consumption:** Using `RestTemplate` and Jackson `@JsonProperty` mapping in `WeatherService` and `WeatherApiResponse`.
 - **MongoDB Transaction Management:** Declaring `MongoTransactionManager` with `@EnableTransactionManagement` in `JournalApplication`.
 
----
-
-## Screenshots
-
-No screenshots are currently included in this repository. Screenshots of Postman/API responses, Swagger/OpenAPI output, or Redis/MongoDB inspection views can be added to a `docs/` or `assets/` folder and linked here as the projects evolve.
-
----
-
 ## Learning Outcomes
 
 Through the code and notes in this repository, the following practical Spring Boot skills are demonstrated:
