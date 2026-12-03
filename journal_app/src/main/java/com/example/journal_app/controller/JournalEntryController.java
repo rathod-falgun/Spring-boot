@@ -47,7 +47,7 @@ public class JournalEntryController {
         if (li != null && !li.isEmpty()) {
             return new ResponseEntity<>(li, HttpStatus.OK);
         }
-        return new ResponseEntity<>(li, HttpStatus.NOT_FOUND);
+        return new ResponseEntity<>(username + " has not any Journal Entry", HttpStatus.NOT_FOUND);
     }
 
     @GetMapping("getContent/{id}")
